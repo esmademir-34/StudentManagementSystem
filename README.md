@@ -1,49 +1,82 @@
-# Student Management System
+# 🎓 Öğrenci Yönetim Sistemi
 
-A modular student management system developed using the C programming language.
+C programlama dili kullanılarak geliştirilmiş, modüler yapıya sahip konsol tabanlı bir Öğrenci Yönetim Sistemi.
 
-## About the Project
+## 📌 Proje Hakkında
 
-This project is a console-based student management system designed to manage student records efficiently. It uses a modular structure to separate student operations, file operations, and statistics.
+Bu proje, öğrenci kayıtlarının düzenli ve kolay bir şekilde yönetilmesini sağlamak amacıyla geliştirilmiştir.
 
-## Features
+Öğrenci ekleme, silme, güncelleme, arama, filtreleme ve istatistiksel değerlendirme gibi temel yönetim işlemlerini gerçekleştirebilmektedir.
 
-- Add students
-- List students
-- Search students by student number or name
-- Update student information
-- Delete student records
-- Filter students by department and class
-- Sort students by GPA
-- Display statistics
-- Save and load student data using binary files
-- Export student records to CSV
+Proje, modüler programlama yaklaşımıyla geliştirilmiş olup öğrenci işlemleri, dosya işlemleri ve istatistik işlemleri ayrı dosyalarda düzenlenmiştir.
 
-## Technologies
+## ✨ Özellikler
 
-- C
-- GCC Compiler
+- Öğrenci ekleme ve listeleme
+- Öğrenci numarasına veya ismine göre arama
+- Öğrenci bilgilerini güncelleme
+- Öğrenci kaydı silme
+- Bölüm ve sınıfa göre filtreleme
+- Genel not ortalamasına (GNO) göre sıralama
+- Öğrenci istatistiklerini görüntüleme
+- Öğrenci verilerini ikili (binary) dosyada saklama
+- Kayıtlı verileri dosyadan yükleme
+- Öğrenci kayıtlarını CSV formatında dışa aktarma
+
+## 🛠️ Kullanılan Teknolojiler
+
+- C Programlama Dili
+- GCC Derleyicisi
 - Visual Studio Code
 
-## Project Structure
+## 📂 Proje Dosya Yapısı
 
 ```text
 StudentManagementSystem/
+│
 ├── main.c
 ├── student.c
 ├── student.h
 ├── file_operations.c
 ├── file_operations.h
 ├── statistics.c
-└── statistics.h
+├── statistics.h
+└── README.md
 ```
 
-## Compilation
+### Modüler Yapı
+
+- **main.c:** Programın ana akışını ve menü işlemlerini yönetir.
+- **student.c / student.h:** Öğrenci kayıt ve yönetim işlemlerini içerir.
+- **file_operations.c / file_operations.h:** Dosyaya veri kaydetme, veri okuma ve CSV dışa aktarma işlemlerini gerçekleştirir.
+- **statistics.c / statistics.h:** Öğrenci verileri üzerinden istatistiksel hesaplamaları gerçekleştirir.
+
+## ⚙️ Kurulum ve Çalıştırma
+
+Projeyi bilgisayarınıza indirdikten sonra GCC derleyicisiyle derleyebilirsiniz.
+
+### 1. Derleme
 
 ```bash
-gcc main.c student.c file_operations.c statistics.c -o StudentManagementSystem
+gcc main.c student.c file_operations.c statistics.c -o StudentManagementSystem.exe
 ```
 
-## Version
+### 2. Çalıştırma
 
-v1.0 – Initial release
+Windows:
+
+```bash
+.\StudentManagementSystem.exe
+```
+
+## 🎯 Projenin Amacı
+
+Bu proje geliştirilirken C programlama dilinde öğrendiğim konuları uygulamaya dökmek; modüler programlama, fonksiyon kullanımı, dosya işlemleri ve veri yönetimi konularında deneyim kazanmak hedeflenmiştir.
+
+## 📌 Proje Durumu
+
+v1.0 – İlk sürüm tamamlandı.
+
+---
+
+**Geliştirici:** Esma Demir
